@@ -1,12 +1,16 @@
-export const metadata = {
-  title: "Discipline Tracker",
-  description: "Daily quest system",
-};
-
-export default function RootLayout({ children }) {
-  return (
-    <html lang="en">
-      <body style={{ margin: 0 }}>{children}</body>
-    </html>
-  );
+{
+  "name": "discipline-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@upstash/redis": "^1.34.0"
+  }
 }
